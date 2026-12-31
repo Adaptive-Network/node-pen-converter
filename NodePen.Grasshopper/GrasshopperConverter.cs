@@ -160,15 +160,14 @@ public sealed partial class GrasshopperConverter(IEnumerable<NodeTemplate> templ
 
             foreach (var isInput in new[] { true, false })
             {
-                var ports = (isInput ? node.Inputs : node.Outputs).OrderBy(port => port.Value).Select(port => port.Key).ToList();
-                var templates = (isInput ? template.Inputs : template.Outputs).OrderBy(port => port.Order).ToList();
+                var ports = GetPorts(node, template, isInput);
                 var direction = isInput ? "Input" : "Output";
 
                 variable.Add($"{direction}Count", ports.Count);
 
                 for (var i = 0; i < ports.Count; i++)
                 {
-                    var port = GetPort(node, ports[i], i, templates, isInput);
+                    var port = ports[i];
                     variable.Add($"{direction}Id", port.Parameter, i);
                     WritePort(variable.AddChunk($"{direction}Param", i), node, port, isInput);
 
@@ -315,48 +314,81 @@ public sealed partial class GrasshopperConverter(IEnumerable<NodeTemplate> templ
             chunk.AddChunk(data.Add("Count", written));
         }
 
-        private static Port GetPort(DocumentNode node, string id, int index, List<PortTemplate> templates, bool isInput)
+        /// <summary>Works out what each port of a component is, in order.</summary>
+        private static List<Port> GetPorts(DocumentNode node, NodeTemplate template, bool isInput)
         {
-            var template = templates.ElementAtOrDefault(index);
-            var configuration = node.PortConfigurations.GetValueOrDefault(id);
             var type = new Guid(node.TemplateId);
-
-            // A port that the user added has no template, so it follows from the last one: "D2" gives "D3".
+            var isScript = IsScript(type);
+            var ids = (isInput ? node.Inputs : node.Outputs).OrderBy(port => port.Value).Select(port => port.Key).ToList();
+            var templates = (isInput ? template.Inputs : template.Outputs).OrderBy(port => port.Order).ToList();
             var last = templates.LastOrDefault();
-            var name = template?.Name ?? NextName(last?.Name, index - templates.Count + 1);
-            var nickName = configuration?.Label ?? template?.NickName ?? NextName(last?.NickName, index - templates.Count + 1);
 
-            Guid parameter;
+            // In a script or an expression, the name of a port is the name of a variable.
+            var variables = ids.Select(id => GetLabel(node, id)).OfType<string>().ToHashSet();
 
-            if (IsScript(type))
+            var isRecorded = ids.Any(id => node.PortConfigurations.GetValueOrDefault(id)?.TemplateIndex is not null);
+            var ports = new List<Port>();
+            var matched = 0;
+            var added = 0;
+
+            foreach (var id in ids)
             {
-                name = nickName;
-                parameter = !isInput && index == 0 && HasStandardOutput(node) ? GhData.Text : GhData.ScriptVariable;
-            }
-            else if (type == Components.Expression && isInput)
-            {
-                name = $"Variable {nickName}";
-                parameter = GhData.ExpressionVariable;
-            }
-            else
-            {
-                parameter = GhData.GetParameter(template?.TypeName ?? last?.TypeName);
+                var configuration = node.PortConfigurations.GetValueOrDefault(id);
+                var label = GetLabel(node, id);
+
+                // The user can add and remove ports, so a port's place doesn't say which template it has. The editor records
+                // that. In older documents, only an added port has a description or a type.
+                var isAdded = configuration is { Description: not null } or { TypeName: not null };
+                var index = isRecorded ? configuration?.TemplateIndex ?? -1 : isAdded ? -1 : matched++;
+                var port = templates.ElementAtOrDefault(index);
+
+                // Without a template, a port follows from the last one: "D2" gives "D3".
+                var offset = port is null ? ++added : 0;
+                var name = port?.Name ?? NextName(last?.Name, offset);
+                var nickName = label ?? port?.NickName ?? NextName(last?.NickName, offset);
+                var typeName = configuration?.TypeName ?? (port ?? last)?.TypeName;
+                var parameter = GhData.GetParameter(typeName);
+
+                if (isScript || (type == Components.Expression && isInput))
+                {
+                    nickName = label ?? NextVariable(variables, isInput);
+                    name = isScript ? nickName : $"Variable {nickName}";
+                    parameter = !isScript ? GhData.ExpressionVariable
+                        : !isInput && ports.Count == 0 && HasStandardOutput(node) ? GhData.Text
+                        : GhData.ScriptVariable;
+                }
+
+                ports.Add(new Port(
+                    id,
+                    name,
+                    nickName,
+                    string.IsNullOrWhiteSpace(configuration?.Description) ? port?.Description ?? "" : configuration.Description,
+                    typeName,
+                    parameter,
+                    isScript || type == Components.Expression ? isInput : port?.IsOptional ?? isInput,
+                    configuration?.Access ?? (port ?? (isScript ? null : last))?.Access,
+                    port?.DefaultValue is { Length: > 0 } defaultValue ? [defaultValue] : isInput ? Components.GetDefaults(type, index) : []));
             }
 
-            return new Port(
-                id,
-                name,
-                nickName,
-                configuration?.Description ?? template?.Description ?? "",
-                parameter,
-                IsScript(type) || type == Components.Expression ? isInput : template?.IsOptional ?? isInput,
-                configuration?.Access ?? template?.Access,
-                template?.DefaultValue is { Length: > 0 } defaultValue ? [defaultValue] : isInput ? Components.GetDefaults(type, index) : []);
+            return ports;
         }
 
-        private static string NextName(string? name, int offset) => name is null
-            ? $"{offset}"
-            : TrailingNumber().Replace(name, match => $"{int.Parse(match.Value) + offset}");
+        /// <summary>The label that the user gave a port. The editor gives a port that was just added a blank one.</summary>
+        private static string? GetLabel(DocumentNode node, string port) =>
+            node.PortConfigurations.GetValueOrDefault(port)?.Label is { } label && !string.IsNullOrWhiteSpace(label) ? label : null;
+
+        private static string NextName(string? name, int offset) =>
+            name is null ? $"{offset}"
+            : TrailingNumber().IsMatch(name) ? TrailingNumber().Replace(name, match => $"{int.Parse(match.Value) + offset}")
+            : $"{name} {offset + 1}";
+
+        /// <summary>The first name that is free, in the order that Grasshopper's script components use.</summary>
+        private static string NextVariable(HashSet<string> used, bool isInput)
+        {
+            var letters = isInput ? "xyzuvw" : "abcdefgh";
+            var names = letters.Select(letter => $"{letter}").Concat(Enumerable.Range(1, int.MaxValue - 1).Select(i => $"{letters[0]}{i}"));
+            return names.First(used.Add);
+        }
 
         private static void WriteBounds(GhxChunk chunk, DocumentNode node)
         {
@@ -447,15 +479,16 @@ public sealed partial class GrasshopperConverter(IEnumerable<NodeTemplate> templ
         {
             var typeName = template.Outputs.Count == 0
                 ? template.Name.Replace(" Swatch", "")
-                : template.Outputs.FirstOrDefault(output => output.Order == node.Outputs.GetValueOrDefault(port))?.TypeName;
+                : GetPorts(node, template, isInput: false).Find(output => output.Id == port)?.TypeName;
 
             return typeName?.ToLowerInvariant() is "colour" or "color" or "domain" or "domain²" or "complex" or "time";
         }
 
         private static string GetUniqueName(string prefix, DocumentNode node, NodeTemplate template, string port, List<ComputeParameter> used)
         {
-            var label = node.PortConfigurations.GetValueOrDefault(port)?.Label
-                ?? template.Outputs.FirstOrDefault(output => output.Order == node.Outputs.GetValueOrDefault(port))?.Name
+            // A node that is itself a parameter goes by its own name.
+            var label = GetLabel(node, port)
+                ?? (template.Outputs.Count == 0 ? null : GetPorts(node, template, isInput: false).Find(output => output.Id == port)?.Name)
                 ?? template.Name;
             var name = $"{prefix}:{label}";
 
@@ -504,7 +537,7 @@ public sealed partial class GrasshopperConverter(IEnumerable<NodeTemplate> templ
         Guid.TryParse(id, out var guid) ? guid : new Guid(SHA256.HashData(Encoding.UTF8.GetBytes(id)).AsSpan(0, 16));
 
     private sealed record Port(
-        string Id, string Name, string NickName, string Description, Guid Parameter, bool IsOptional, string? Access, string[] DefaultValues);
+        string Id, string Name, string NickName, string Description, string? TypeName, Guid Parameter, bool IsOptional, string? Access, string[] DefaultValues);
 }
 
 /// <summary>Which results Rhino.Compute returns.</summary>

@@ -62,6 +62,11 @@ public sealed record PortConfiguration
     public string? TypeName { get; init; }
     public List<string> Flags { get; init; } = [];
     public string? Access { get; init; }
+    /// <summary>
+    /// Which of its template's ports this is, once the user added or removed a port on that side of the node.
+    /// Null for a port that the user added, and in documents that don't record it.
+    /// </summary>
+    public int? TemplateIndex { get; init; }
 }
 
 public sealed record DataTree
