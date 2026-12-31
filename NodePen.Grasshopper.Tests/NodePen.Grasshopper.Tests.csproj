@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <!-- Only for GH_IO, McNeel's own reader for Grasshopper files, which runs without Rhino. -->
+    <PackageReference Include="System.Drawing.Common" Version="10.0.0" />
+    <PackageReference Include="Grasshopper" Version="8.38.26343.13001" ExcludeAssets="all" GeneratePathProperty="true" />
+    <Reference Include="$(PkgGrasshopper)/lib/net7.0/GH_IO.dll" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../NodePen.Grasshopper/NodePen.Grasshopper.csproj" />
+    <Using Include="Xunit" />
+    <Content Include="Fixtures/*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

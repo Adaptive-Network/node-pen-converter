@@ -1,0 +1,2303 @@
+{
+  "id": "sample",
+  "version": 1,
+  "meta": {
+    "name": "Sample & \"test\""
+  },
+  "nodes": {
+    "d9b2877c-3932-4237-8d03-c9e44057a3fb": {
+      "instanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+      "templateId": "57da07bd-ecab-415d-9d86-af36d7073abc",
+      "position": {
+        "x": 0,
+        "y": 160
+      },
+      "dimensions": {
+        "width": 201,
+        "height": 36
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "output": {
+          "dx": 201,
+          "dy": 18
+        },
+        "handle": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "number",
+                  "description": "7.5",
+                  "order": 0,
+                  "value": "7.5"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "number"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {},
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "min": 0,
+        "max": 20,
+        "precision": 1
+      }
+    },
+    "abdbcbed-8bd1-4cd5-b64b-cc6f02a4ebf2": {
+      "instanceId": "abdbcbed-8bd1-4cd5-b64b-cc6f02a4ebf2",
+      "templateId": "57da07bd-ecab-415d-9d86-af36d7073abc",
+      "position": {
+        "x": 0,
+        "y": 220
+      },
+      "dimensions": {
+        "width": 201,
+        "height": 36
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "output": {
+          "dx": 201,
+          "dy": 18
+        },
+        "handle": {
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "number",
+                  "description": "4",
+                  "order": 0,
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "number"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {},
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "min": 0,
+        "max": 20,
+        "precision": 0
+      }
+    },
+    "0e546fc2-8fec-499a-9928-8a7d19dad83a": {
+      "instanceId": "0e546fc2-8fec-499a-9928-8a7d19dad83a",
+      "templateId": "e64c5fb1-845c-4ab1-8911-5f338516ba67",
+      "position": {
+        "x": 300,
+        "y": 280
+      },
+      "dimensions": {
+        "width": 152,
+        "height": 130
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 76,
+          "dy": 0
+        },
+        "e1621978-af42-456e-b556-13586de08243": {
+          "dx": 0,
+          "dy": 25
+        },
+        "f7b49e14-9eab-4147-9a05-34793a6482d2": {
+          "dx": 0,
+          "dy": 65
+        },
+        "ab73befb-2fa7-4a86-ae75-99ce67c26d85": {
+          "dx": 0,
+          "dy": 105
+        },
+        "7b55d451-dc9d-49ca-81e3-a8f88771bebb": {
+          "dx": 152,
+          "dy": 65
+        }
+      },
+      "values": {
+        "e1621978-af42-456e-b556-13586de08243": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        },
+        "f7b49e14-9eab-4147-9a05-34793a6482d2": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        },
+        "ab73befb-2fa7-4a86-ae75-99ce67c26d85": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        }
+      },
+      "sources": {
+        "e1621978-af42-456e-b556-13586de08243": [
+          {
+            "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+            "portInstanceId": "output"
+          }
+        ],
+        "f7b49e14-9eab-4147-9a05-34793a6482d2": [],
+        "ab73befb-2fa7-4a86-ae75-99ce67c26d85": [
+          {
+            "nodeInstanceId": "abdbcbed-8bd1-4cd5-b64b-cc6f02a4ebf2",
+            "portInstanceId": "output"
+          }
+        ]
+      },
+      "inputs": {
+        "e1621978-af42-456e-b556-13586de08243": 0,
+        "f7b49e14-9eab-4147-9a05-34793a6482d2": 1,
+        "ab73befb-2fa7-4a86-ae75-99ce67c26d85": 2
+      },
+      "outputs": {
+        "7b55d451-dc9d-49ca-81e3-a8f88771bebb": 0
+      },
+      "portConfigurations": {
+        "e1621978-af42-456e-b556-13586de08243": {
+          "label": null,
+          "flags": []
+        },
+        "f7b49e14-9eab-4147-9a05-34793a6482d2": {
+          "label": null,
+          "flags": []
+        },
+        "ab73befb-2fa7-4a86-ae75-99ce67c26d85": {
+          "label": null,
+          "flags": []
+        },
+        "7b55d451-dc9d-49ca-81e3-a8f88771bebb": {
+          "label": null,
+          "flags": [
+            "graft"
+          ]
+        }
+      }
+    },
+    "3ba57cc4-f063-4fa6-af91-12fe59e015e5": {
+      "instanceId": "3ba57cc4-f063-4fa6-af91-12fe59e015e5",
+      "templateId": "a0d62394-a118-422d-abb3-6af115c75b25",
+      "position": {
+        "x": 600,
+        "y": 340
+      },
+      "dimensions": {
+        "width": 152,
+        "height": 130
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 76,
+          "dy": 0
+        },
+        "a3210671-a8c5-41e5-8cc4-a7ba158ebb82": {
+          "dx": 0,
+          "dy": 45
+        },
+        "8df63b58-43e9-4d42-a9c3-a941f5c249b4": {
+          "dx": 0,
+          "dy": 85
+        },
+        "75d2cae8-9b99-447e-9928-e99ffed87f35": {
+          "dx": 152,
+          "dy": 65
+        }
+      },
+      "values": {
+        "a3210671-a8c5-41e5-8cc4-a7ba158ebb82": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        },
+        "8df63b58-43e9-4d42-a9c3-a941f5c249b4": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "number",
+                  "description": "100",
+                  "order": 0,
+                  "value": "100"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "number"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "a3210671-a8c5-41e5-8cc4-a7ba158ebb82": [
+          {
+            "nodeInstanceId": "0e546fc2-8fec-499a-9928-8a7d19dad83a",
+            "portInstanceId": "7b55d451-dc9d-49ca-81e3-a8f88771bebb"
+          }
+        ],
+        "8df63b58-43e9-4d42-a9c3-a941f5c249b4": []
+      },
+      "inputs": {
+        "a3210671-a8c5-41e5-8cc4-a7ba158ebb82": 0,
+        "8df63b58-43e9-4d42-a9c3-a941f5c249b4": 1
+      },
+      "outputs": {
+        "75d2cae8-9b99-447e-9928-e99ffed87f35": 0
+      },
+      "portConfigurations": {
+        "a3210671-a8c5-41e5-8cc4-a7ba158ebb82": {
+          "label": null,
+          "flags": []
+        },
+        "8df63b58-43e9-4d42-a9c3-a941f5c249b4": {
+          "label": null,
+          "flags": []
+        },
+        "75d2cae8-9b99-447e-9928-e99ffed87f35": {
+          "label": null,
+          "flags": []
+        }
+      }
+    },
+    "ee9c0fb9-d0c6-418c-90e4-5237c332aaeb": {
+      "instanceId": "ee9c0fb9-d0c6-418c-90e4-5237c332aaeb",
+      "templateId": "59e0b89a-e487-49f8-bab8-b5bab16be14c",
+      "position": {
+        "x": 900,
+        "y": 400
+      },
+      "dimensions": {
+        "width": 200,
+        "height": 150
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "input": {
+          "dx": 0,
+          "dy": 75
+        },
+        "output": {
+          "dx": 200,
+          "dy": 75
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "string",
+                  "description": "",
+                  "order": 0,
+                  "value": ""
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "string"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "input": [
+          {
+            "nodeInstanceId": "3ba57cc4-f063-4fa6-af91-12fe59e015e5",
+            "portInstanceId": "75d2cae8-9b99-447e-9928-e99ffed87f35"
+          }
+        ]
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "textContent": null,
+        "multilineData": false
+      }
+    },
+    "fa7f5591-b183-407f-ac79-3163d90eab61": {
+      "instanceId": "fa7f5591-b183-407f-ac79-3163d90eab61",
+      "templateId": "59e0b89a-e487-49f8-bab8-b5bab16be14c",
+      "position": {
+        "x": 900,
+        "y": 460
+      },
+      "dimensions": {
+        "width": 200,
+        "height": 150
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "input": {
+          "dx": 0,
+          "dy": 75
+        },
+        "output": {
+          "dx": 200,
+          "dy": 75
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "string",
+                  "description": "",
+                  "order": 0,
+                  "value": ""
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "string"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "textContent": "one <1>\ntwo & é 🦗",
+        "multilineData": false
+      }
+    },
+    "d38baf5a-c255-4e10-ae5c-4bad21cc28da": {
+      "instanceId": "d38baf5a-c255-4e10-ae5c-4bad21cc28da",
+      "templateId": "59e0b89a-e487-49f8-bab8-b5bab16be14c",
+      "position": {
+        "x": 900,
+        "y": 520
+      },
+      "dimensions": {
+        "width": 200,
+        "height": 150
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "input": {
+          "dx": 0,
+          "dy": 75
+        },
+        "output": {
+          "dx": 200,
+          "dy": 75
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "string",
+                  "description": "",
+                  "order": 0,
+                  "value": ""
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "string"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "textContent": "one\ntwo",
+        "multilineData": true
+      }
+    },
+    "a49a715a-c9f8-4e94-9ed3-173e866dad06": {
+      "instanceId": "a49a715a-c9f8-4e94-9ed3-173e866dad06",
+      "templateId": "2e78987b-9dfb-42a2-8b76-3923ac8bd91a",
+      "position": {
+        "x": 0,
+        "y": 580
+      },
+      "dimensions": {
+        "width": 125,
+        "height": 36
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "output": {
+          "dx": 125,
+          "dy": 18
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": "Toggle",
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "value": true
+      }
+    },
+    "fb35bbb0-a144-4828-983a-61986dabc495": {
+      "instanceId": "fb35bbb0-a144-4828-983a-61986dabc495",
+      "templateId": "9c53bac0-ba66-40bd-8154-ce9829b9db1a",
+      "position": {
+        "x": 0,
+        "y": 640
+      },
+      "dimensions": {
+        "width": 36,
+        "height": 36
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "output": {
+          "dx": 36,
+          "dy": 18
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "r": 10,
+        "g": 20,
+        "b": 30
+      }
+    },
+    "0c7c5cf2-7dcd-4525-8209-400b57c28214": {
+      "instanceId": "0c7c5cf2-7dcd-4525-8209-400b57c28214",
+      "templateId": "00027467-0d24-4fa7-b178-8dc0ac5f42ec",
+      "position": {
+        "x": 0,
+        "y": 700
+      },
+      "dimensions": {
+        "width": 180,
+        "height": 36
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "output": {
+          "dx": 180,
+          "dy": 18
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "listMode": "dropdown",
+        "items": [
+          {
+            "name": "A",
+            "expression": "1",
+            "isSelected": false
+          },
+          {
+            "name": "B",
+            "expression": "\"bee\"",
+            "isSelected": true
+          }
+        ]
+      }
+    },
+    "107c5b74-361b-4e70-8689-78a1e3929b72": {
+      "instanceId": "107c5b74-361b-4e70-8689-78a1e3929b72",
+      "templateId": "318dacd7-9073-4ede-b043-a0c132eb77e0",
+      "position": {
+        "x": 0,
+        "y": 760
+      },
+      "dimensions": {
+        "width": 196,
+        "height": 196
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "output": {
+          "dx": 196,
+          "dy": 98
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "point",
+                  "description": "{2.5, 0, 0}",
+                  "order": 0,
+                  "value": "2.5,0,0"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "point"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "mode": "2D",
+        "x": {
+          "min": 0,
+          "max": 10
+        },
+        "y": {
+          "min": -5,
+          "max": 5
+        },
+        "z": {
+          "min": 0,
+          "max": 1
+        }
+      }
+    },
+    "97bd9bc4-1b7e-45b4-9f94-36eabd7dbcf3": {
+      "instanceId": "97bd9bc4-1b7e-45b4-9f94-36eabd7dbcf3",
+      "templateId": "bc984576-7aa6-491f-a91d-e444c33675a7",
+      "position": {
+        "x": 300,
+        "y": 820
+      },
+      "dimensions": {
+        "width": 196,
+        "height": 196
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "input": {
+          "dx": 0,
+          "dy": 98
+        },
+        "output": {
+          "dx": 196,
+          "dy": 98
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "input": [
+          {
+            "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+            "portInstanceId": "output"
+          }
+        ]
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "graphType": "linear",
+        "grips": [
+          {
+            "x": 0.25,
+            "y": 0.25
+          },
+          {
+            "x": 0.75,
+            "y": 0.75
+          }
+        ],
+        "domain": {
+          "source": {
+            "min": 0,
+            "max": 10
+          },
+          "target": {
+            "min": 0,
+            "max": 100
+          }
+        }
+      }
+    },
+    "b12baede-d458-4824-978e-69ec2f7c4e0c": {
+      "instanceId": "b12baede-d458-4824-978e-69ec2f7c4e0c",
+      "templateId": "bc984576-7aa6-491f-a91d-e444c33675a7",
+      "position": {
+        "x": 300,
+        "y": 880
+      },
+      "dimensions": {
+        "width": 196,
+        "height": 196
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "input": {
+          "dx": 0,
+          "dy": 98
+        },
+        "output": {
+          "dx": 196,
+          "dy": 98
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "input": [
+          {
+            "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+            "portInstanceId": "output"
+          }
+        ]
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "graphType": "bezier",
+        "grips": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 0.25,
+            "y": 0.25
+          },
+          {
+            "x": 0.75,
+            "y": 0.75
+          },
+          {
+            "x": 1,
+            "y": 1
+          }
+        ],
+        "domain": {
+          "source": {
+            "min": 0,
+            "max": 10
+          },
+          "target": {
+            "min": 0,
+            "max": 100
+          }
+        }
+      }
+    },
+    "4d8531b3-dcb3-43f9-8cbe-dada09240ff1": {
+      "instanceId": "4d8531b3-dcb3-43f9-8cbe-dada09240ff1",
+      "templateId": "6da9f120-3ad0-4b6e-9fe0-f8cde3a649b7",
+      "position": {
+        "x": 300,
+        "y": 940
+      },
+      "dimensions": {
+        "width": 300,
+        "height": 130
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 150,
+          "dy": 0
+        },
+        "128aae7f-bd74-41af-9451-60966d1bbacb": {
+          "dx": 0,
+          "dy": 25
+        },
+        "44517204-ee70-4ccd-a9d1-1058e71be442": {
+          "dx": 0,
+          "dy": 65
+        },
+        "2d391ff2-5333-4cc3-9846-689b77b8ccb3": {
+          "dx": 0,
+          "dy": 105
+        },
+        "65828658-6bbc-4494-8f43-b61a355cc61c": {
+          "dx": 300,
+          "dy": 65
+        }
+      },
+      "values": {
+        "128aae7f-bd74-41af-9451-60966d1bbacb": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        },
+        "44517204-ee70-4ccd-a9d1-1058e71be442": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        },
+        "2d391ff2-5333-4cc3-9846-689b77b8ccb3": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "number",
+                  "description": "0.5",
+                  "order": 0,
+                  "value": "0.5"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "number"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "128aae7f-bd74-41af-9451-60966d1bbacb": [],
+        "44517204-ee70-4ccd-a9d1-1058e71be442": [],
+        "2d391ff2-5333-4cc3-9846-689b77b8ccb3": []
+      },
+      "inputs": {
+        "128aae7f-bd74-41af-9451-60966d1bbacb": 0,
+        "44517204-ee70-4ccd-a9d1-1058e71be442": 1,
+        "2d391ff2-5333-4cc3-9846-689b77b8ccb3": 2
+      },
+      "outputs": {
+        "65828658-6bbc-4494-8f43-b61a355cc61c": 0
+      },
+      "portConfigurations": {
+        "128aae7f-bd74-41af-9451-60966d1bbacb": {
+          "label": null,
+          "flags": []
+        },
+        "44517204-ee70-4ccd-a9d1-1058e71be442": {
+          "label": null,
+          "flags": []
+        },
+        "2d391ff2-5333-4cc3-9846-689b77b8ccb3": {
+          "label": null,
+          "flags": []
+        },
+        "65828658-6bbc-4494-8f43-b61a355cc61c": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "linear": true,
+        "locked": false,
+        "grips": [
+          {
+            "position": 0,
+            "colorLeft": {
+              "r": 255,
+              "g": 0,
+              "b": 0
+            },
+            "colorRight": {
+              "r": 255,
+              "g": 0,
+              "b": 0
+            }
+          },
+          {
+            "position": 1,
+            "colorLeft": {
+              "r": 0,
+              "g": 0,
+              "b": 255
+            },
+            "colorRight": {
+              "r": 0,
+              "g": 0,
+              "b": 255
+            }
+          }
+        ]
+      }
+    },
+    "24543add-39aa-4b33-a3a6-6883effdc730": {
+      "instanceId": "24543add-39aa-4b33-a3a6-6883effdc730",
+      "templateId": "b6236720-8d88-4289-93c3-ac4c99f9b97b",
+      "position": {
+        "x": 300,
+        "y": 1000
+      },
+      "dimensions": {
+        "width": 48,
+        "height": 18
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "input": {
+          "dx": 0,
+          "dy": 9
+        },
+        "output": {
+          "dx": 48,
+          "dy": 9
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "input": [
+          {
+            "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+            "portInstanceId": "output"
+          }
+        ]
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      }
+    },
+    "578360da-ac0e-4753-ab65-27173bb2d65b": {
+      "instanceId": "578360da-ac0e-4753-ab65-27173bb2d65b",
+      "templateId": "fbac3e32-f100-4292-8692-77240a42fd1a",
+      "position": {
+        "x": 0,
+        "y": 1060
+      },
+      "dimensions": {
+        "width": 152,
+        "height": 32
+      },
+      "status": {
+        "isVisible": false,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 21,
+          "dy": 0
+        },
+        "output": {
+          "dx": 152,
+          "dy": 16
+        },
+        "input": {
+          "dx": 0,
+          "dy": 16
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "point",
+                  "description": "{1, 2, 3}",
+                  "order": 0,
+                  "value": "1,2,3"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "point"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      }
+    },
+    "f8922f1c-f851-46fe-8ce9-bb77e82d4095": {
+      "instanceId": "f8922f1c-f851-46fe-8ce9-bb77e82d4095",
+      "templateId": "203a91c3-287a-43b6-a9c5-ebb96240a650",
+      "position": {
+        "x": 0,
+        "y": 1120
+      },
+      "dimensions": {
+        "width": 152,
+        "height": 32
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 21,
+          "dy": 0
+        },
+        "output": {
+          "dx": 152,
+          "dy": 16
+        },
+        "input": {
+          "dx": 0,
+          "dy": 16
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "color",
+                  "description": "1,2,3",
+                  "order": 0,
+                  "value": "1,2,3"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "color"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      }
+    },
+    "1f1257f6-08cd-44f3-a8a5-6ae0227384f8": {
+      "instanceId": "1f1257f6-08cd-44f3-a8a5-6ae0227384f8",
+      "templateId": "3e8ca6be-fda8-4aaf-b5c0-3c54c8bb7312",
+      "position": {
+        "x": 0,
+        "y": 1180
+      },
+      "dimensions": {
+        "width": 152,
+        "height": 32
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 21,
+          "dy": 0
+        },
+        "output": {
+          "dx": 152,
+          "dy": 16
+        },
+        "input": {
+          "dx": 0,
+          "dy": 16
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0;1}",
+              "values": [
+                {
+                  "type": "number",
+                  "order": 0,
+                  "value": "1",
+                  "description": ""
+                },
+                {
+                  "type": "number",
+                  "order": 1,
+                  "value": "2.25",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "order": 1,
+              "path": "{0;2}",
+              "values": [
+                {
+                  "type": "number",
+                  "order": 0,
+                  "value": "3",
+                  "description": ""
+                }
+              ]
+            }
+          ],
+          "stats": {}
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": [
+            "flatten"
+          ]
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      }
+    },
+    "ab7e88a9-dd0f-4e79-abbc-a1202aa059d0": {
+      "instanceId": "ab7e88a9-dd0f-4e79-abbc-a1202aa059d0",
+      "templateId": "3ede854e-c753-40eb-84cb-b48008f14fd4",
+      "position": {
+        "x": 0,
+        "y": 1240
+      },
+      "dimensions": {
+        "width": 152,
+        "height": 32
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 21,
+          "dy": 0
+        },
+        "output": {
+          "dx": 152,
+          "dy": 16
+        },
+        "input": {
+          "dx": 0,
+          "dy": 16
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "string",
+                  "description": "hello",
+                  "order": 0,
+                  "value": "hello"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "string"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      }
+    },
+    "47f18b32-6a95-4cd5-a3f8-c35080245888": {
+      "instanceId": "47f18b32-6a95-4cd5-a3f8-c35080245888",
+      "templateId": "3cadddef-1e2b-4c09-9390-0e8f78f7609f",
+      "position": {
+        "x": 300,
+        "y": 1300
+      },
+      "dimensions": {
+        "width": 152,
+        "height": 90
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 76,
+          "dy": 0
+        },
+        "6835eb0a-4953-4d96-95ef-6c3688704f3f": {
+          "dx": 0,
+          "dy": 25
+        },
+        "b3e2b8a5-a2ae-415d-86e6-331fa683cee5": {
+          "dx": 0,
+          "dy": 65
+        },
+        "c1f9adeb-8ce9-4838-8cf9-bc30ff77bb3a": {
+          "dx": 152,
+          "dy": 45
+        }
+      },
+      "values": {
+        "6835eb0a-4953-4d96-95ef-6c3688704f3f": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        },
+        "b3e2b8a5-a2ae-415d-86e6-331fa683cee5": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueCount": 0,
+            "valueTypes": []
+          }
+        },
+        "7f0c1a7e-0000-4000-8000-000000000003": {
+          "branches": []
+        }
+      },
+      "sources": {
+        "6835eb0a-4953-4d96-95ef-6c3688704f3f": [
+          {
+            "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+            "portInstanceId": "output"
+          }
+        ],
+        "b3e2b8a5-a2ae-415d-86e6-331fa683cee5": [
+          {
+            "nodeInstanceId": "ab7e88a9-dd0f-4e79-abbc-a1202aa059d0",
+            "portInstanceId": "output"
+          }
+        ],
+        "7f0c1a7e-0000-4000-8000-000000000003": [
+          {
+            "nodeInstanceId": "abdbcbed-8bd1-4cd5-b64b-cc6f02a4ebf2",
+            "portInstanceId": "output"
+          }
+        ]
+      },
+      "inputs": {
+        "6835eb0a-4953-4d96-95ef-6c3688704f3f": 0,
+        "b3e2b8a5-a2ae-415d-86e6-331fa683cee5": 1,
+        "7f0c1a7e-0000-4000-8000-000000000003": 2
+      },
+      "outputs": {
+        "c1f9adeb-8ce9-4838-8cf9-bc30ff77bb3a": 0
+      },
+      "portConfigurations": {
+        "6835eb0a-4953-4d96-95ef-6c3688704f3f": {
+          "label": null,
+          "flags": []
+        },
+        "b3e2b8a5-a2ae-415d-86e6-331fa683cee5": {
+          "label": null,
+          "flags": []
+        },
+        "c1f9adeb-8ce9-4838-8cf9-bc30ff77bb3a": {
+          "label": null,
+          "flags": []
+        },
+        "7f0c1a7e-0000-4000-8000-000000000003": {
+          "label": null,
+          "flags": []
+        }
+      }
+    },
+    "4f5b1e3c-afdb-40d9-8f70-95564cc812d4": {
+      "instanceId": "4f5b1e3c-afdb-40d9-8f70-95564cc812d4",
+      "templateId": "9df5e896-552d-4c8c-b9ca-4fc147ffa022",
+      "position": {
+        "x": 300,
+        "y": 1360
+      },
+      "dimensions": {
+        "width": 280,
+        "height": 90
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 140,
+          "dy": 0
+        },
+        "4c0bc300-4791-409e-8936-8be29fb56e23": {
+          "dx": 0,
+          "dy": 25
+        },
+        "7d58be6d-0158-4d01-9400-d215279e428d": {
+          "dx": 0,
+          "dy": 65
+        },
+        "2f6160bf-a98d-4078-925b-41ae3eb2f5cd": {
+          "dx": 280,
+          "dy": 45
+        }
+      },
+      "values": {
+        "4c0bc300-4791-409e-8936-8be29fb56e23": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "number",
+                  "description": "9",
+                  "order": 0,
+                  "value": "9"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "number"
+            ],
+            "valueCount": 1
+          }
+        },
+        "7d58be6d-0158-4d01-9400-d215279e428d": {
+          "branches": [
+            {
+              "order": 0,
+              "path": "{0}",
+              "values": [
+                {
+                  "type": "number",
+                  "description": "8",
+                  "order": 0,
+                  "value": "8"
+                }
+              ]
+            }
+          ],
+          "stats": {
+            "branchCount": 1,
+            "branchValueCountDomain": [
+              1,
+              1
+            ],
+            "treeStructure": "single",
+            "valueTypes": [
+              "number"
+            ],
+            "valueCount": 1
+          }
+        }
+      },
+      "sources": {
+        "4c0bc300-4791-409e-8936-8be29fb56e23": [
+          {
+            "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+            "portInstanceId": "output"
+          }
+        ],
+        "7d58be6d-0158-4d01-9400-d215279e428d": []
+      },
+      "inputs": {
+        "4c0bc300-4791-409e-8936-8be29fb56e23": 0,
+        "7d58be6d-0158-4d01-9400-d215279e428d": 1
+      },
+      "outputs": {
+        "2f6160bf-a98d-4078-925b-41ae3eb2f5cd": 0
+      },
+      "portConfigurations": {
+        "4c0bc300-4791-409e-8936-8be29fb56e23": {
+          "label": "x",
+          "flags": []
+        },
+        "7d58be6d-0158-4d01-9400-d215279e428d": {
+          "label": "y",
+          "flags": []
+        },
+        "2f6160bf-a98d-4078-925b-41ae3eb2f5cd": {
+          "label": null,
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "expression": "x * y"
+      }
+    },
+    "8edb9cab-86b5-46e8-8e35-275d49669e94": {
+      "instanceId": "8edb9cab-86b5-46e8-8e35-275d49669e94",
+      "templateId": "719467e6-7cf5-4848-99b0-c5dd57e5442c",
+      "position": {
+        "x": 300,
+        "y": 1420
+      },
+      "dimensions": {
+        "width": 162,
+        "height": 90
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 76,
+          "dy": 0
+        },
+        "cb6ff053-a363-4e8a-82e7-3b2488587659": {
+          "dx": 0,
+          "dy": 25
+        },
+        "b00516b3-5f4b-4e7a-b5bd-a6f4c4b9f7f6": {
+          "dx": 0,
+          "dy": 65
+        },
+        "ff10ebee-1586-47d9-8fd3-c5531f3bed99": {
+          "dx": 162,
+          "dy": 25
+        },
+        "5e2d5fbf-cfb5-4eeb-b837-83ecc1cac193": {
+          "dx": 162,
+          "dy": 65
+        }
+      },
+      "values": {
+        "cb6ff053-a363-4e8a-82e7-3b2488587659": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        },
+        "b00516b3-5f4b-4e7a-b5bd-a6f4c4b9f7f6": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "cb6ff053-a363-4e8a-82e7-3b2488587659": [
+          {
+            "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+            "portInstanceId": "output"
+          }
+        ],
+        "b00516b3-5f4b-4e7a-b5bd-a6f4c4b9f7f6": []
+      },
+      "inputs": {
+        "cb6ff053-a363-4e8a-82e7-3b2488587659": 0,
+        "b00516b3-5f4b-4e7a-b5bd-a6f4c4b9f7f6": 1
+      },
+      "outputs": {
+        "ff10ebee-1586-47d9-8fd3-c5531f3bed99": 0,
+        "5e2d5fbf-cfb5-4eeb-b837-83ecc1cac193": 1
+      },
+      "portConfigurations": {
+        "cb6ff053-a363-4e8a-82e7-3b2488587659": {
+          "label": "x",
+          "flags": [],
+          "access": "item"
+        },
+        "b00516b3-5f4b-4e7a-b5bd-a6f4c4b9f7f6": {
+          "label": "y",
+          "flags": [],
+          "access": "list"
+        },
+        "ff10ebee-1586-47d9-8fd3-c5531f3bed99": {
+          "label": "out",
+          "flags": []
+        },
+        "5e2d5fbf-cfb5-4eeb-b837-83ecc1cac193": {
+          "label": "a",
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "source": "\"\"\"Grasshopper Script\"\"\"\na = \"Hello Python 3 in Grasshopper!\"\nprint(a)",
+        "standardOutput": true
+      }
+    },
+    "8b39fa8e-3e4e-43d2-8033-9eef5ff1fe69": {
+      "instanceId": "8b39fa8e-3e4e-43d2-8033-9eef5ff1fe69",
+      "templateId": "b6ba1144-02d6-4a2d-b53c-ec62e290eeb7",
+      "position": {
+        "x": 300,
+        "y": 1480
+      },
+      "dimensions": {
+        "width": 162,
+        "height": 90
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": true,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 76,
+          "dy": 0
+        },
+        "7f470161-659d-482a-ac53-437f17a3de79": {
+          "dx": 0,
+          "dy": 25
+        },
+        "ea795fb7-23f0-4e22-80dd-51a4e51b5bb5": {
+          "dx": 0,
+          "dy": 65
+        },
+        "ea4c67b7-c700-4e9e-b08d-2c3dc487fc1f": {
+          "dx": 162,
+          "dy": 25
+        },
+        "906c4964-3454-416f-8c84-f2a6549e5e66": {
+          "dx": 162,
+          "dy": 65
+        }
+      },
+      "values": {
+        "7f470161-659d-482a-ac53-437f17a3de79": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        },
+        "ea795fb7-23f0-4e22-80dd-51a4e51b5bb5": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "7f470161-659d-482a-ac53-437f17a3de79": [],
+        "ea795fb7-23f0-4e22-80dd-51a4e51b5bb5": []
+      },
+      "inputs": {
+        "7f470161-659d-482a-ac53-437f17a3de79": 0,
+        "ea795fb7-23f0-4e22-80dd-51a4e51b5bb5": 1
+      },
+      "outputs": {
+        "ea4c67b7-c700-4e9e-b08d-2c3dc487fc1f": 0,
+        "906c4964-3454-416f-8c84-f2a6549e5e66": 1
+      },
+      "portConfigurations": {
+        "7f470161-659d-482a-ac53-437f17a3de79": {
+          "label": "x",
+          "flags": [],
+          "access": "item"
+        },
+        "ea795fb7-23f0-4e22-80dd-51a4e51b5bb5": {
+          "label": "y",
+          "flags": [],
+          "access": "item"
+        },
+        "ea4c67b7-c700-4e9e-b08d-2c3dc487fc1f": {
+          "label": "out",
+          "flags": []
+        },
+        "906c4964-3454-416f-8c84-f2a6549e5e66": {
+          "label": "a",
+          "flags": []
+        }
+      },
+      "nodeConfiguration": {
+        "source": "// Grasshopper Script Instance\n#region Usings\nusing System;\nusing System.Linq;\nusing System.Collections;\nusing System.Collections.Generic;\nusing System.Drawing;\n\nusing Rhino;\nusing Rhino.Geometry;\n\nusing Grasshopper;\nusing Grasshopper.Kernel;\nusing Grasshopper.Kernel.Data;\nusing Grasshopper.Kernel.Types;\n#endregion\n\npublic class Script_Instance : GH_ScriptInstance\n{\n    #region Notes\n    /*\n      Members:\n        RhinoDoc RhinoDocument\n        GH_Document GrasshopperDocument\n        IGH_Component Component\n        int Iteration\n\n      Methods (Virtual & overridable):\n        Print(string text)\n        Print(string format, params object[] args)\n        Reflect(object obj)\n        Reflect(object obj, string method_name)\n    */\n    #endregion\n\n    private void RunScript(object x, object y, ref object a)\n    {\n        // Write your logic here\n        a = null;\n    }\n}",
+        "standardOutput": true
+      }
+    },
+    "49cc3c39-5677-4b39-9011-494acc7c0fc1": {
+      "instanceId": "49cc3c39-5677-4b39-9011-494acc7c0fc1",
+      "templateId": "b6236720-8d88-4289-93c3-ac4c99f9b97b",
+      "position": {
+        "x": 300,
+        "y": 1540
+      },
+      "dimensions": {
+        "width": 48,
+        "height": 18
+      },
+      "status": {
+        "isVisible": true,
+        "isEnabled": false,
+        "isProvisional": false
+      },
+      "anchors": {
+        "labelDeltaX": {
+          "dx": 0,
+          "dy": 0
+        },
+        "input": {
+          "dx": 0,
+          "dy": 9
+        },
+        "output": {
+          "dx": 48,
+          "dy": 9
+        }
+      },
+      "values": {
+        "input": {
+          "branches": [],
+          "stats": {
+            "branchCount": 0,
+            "branchValueCountDomain": [
+              0,
+              0
+            ],
+            "treeStructure": "empty",
+            "valueTypes": [],
+            "valueCount": 0
+          }
+        }
+      },
+      "sources": {
+        "input": []
+      },
+      "inputs": {
+        "input": 0
+      },
+      "outputs": {
+        "output": 0
+      },
+      "portConfigurations": {
+        "input": {
+          "label": null,
+          "flags": []
+        },
+        "output": {
+          "label": null,
+          "flags": []
+        }
+      }
+    }
+  },
+  "groups": {
+    "g": {
+      "label": "Inputs",
+      "color": "#98e2c6",
+      "items": {
+        "nodes": [
+          "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+          "abdbcbed-8bd1-4cd5-b64b-cc6f02a4ebf2"
+        ]
+      }
+    }
+  },
+  "clusters": {},
+  "controls": {
+    "input": {
+      "a": {
+        "order": 0,
+        "ref": {
+          "nodeInstanceId": "d9b2877c-3932-4237-8d03-c9e44057a3fb",
+          "portInstanceId": "output"
+        }
+      },
+      "b": {
+        "order": 1,
+        "ref": {
+          "nodeInstanceId": "ab7e88a9-dd0f-4e79-abbc-a1202aa059d0",
+          "portInstanceId": "input"
+        }
+      },
+      "c": {
+        "order": 2,
+        "ref": {
+          "nodeInstanceId": "fa7f5591-b183-407f-ac79-3163d90eab61",
+          "portInstanceId": "input"
+        }
+      },
+      "d": {
+        "order": 3,
+        "ref": {
+          "nodeInstanceId": "fb35bbb0-a144-4828-983a-61986dabc495",
+          "portInstanceId": "output"
+        }
+      }
+    },
+    "output": {
+      "a": {
+        "order": 4,
+        "ref": {
+          "nodeInstanceId": "3ba57cc4-f063-4fa6-af91-12fe59e015e5",
+          "portInstanceId": "75d2cae8-9b99-447e-9928-e99ffed87f35"
+        }
+      },
+      "b": {
+        "order": 5,
+        "ref": {
+          "nodeInstanceId": "fb35bbb0-a144-4828-983a-61986dabc495",
+          "portInstanceId": "output"
+        }
+      },
+      "c": {
+        "order": 6,
+        "ref": {
+          "nodeInstanceId": "1f1257f6-08cd-44f3-a8a5-6ae0227384f8",
+          "portInstanceId": "output"
+        }
+      },
+      "d": {
+        "order": 7,
+        "ref": {
+          "nodeInstanceId": "97bd9bc4-1b7e-45b4-9f94-36eabd7dbcf3",
+          "portInstanceId": "output"
+        }
+      }
+    }
+  },
+  "settings": {
+    "units": "mm"
+  }
+}

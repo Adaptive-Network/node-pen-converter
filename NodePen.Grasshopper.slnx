@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NodePen.Grasshopper.Tests/NodePen.Grasshopper.Tests.csproj" />
+  <Project Path="NodePen.Grasshopper/NodePen.Grasshopper.csproj" />
+</Solution>
