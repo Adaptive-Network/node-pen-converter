@@ -176,6 +176,37 @@ public class GrasshopperConverterTests
         Assert.Equal(["x", "y", "z", "u"], inputs.Select(input => input.GetString("NickName")));
     }
 
+    [Fact]
+    public void Keeps_later_ports_matched_when_one_was_removed_before_them()
+    {
+        var inputs = GetInputs(
+            Component([Template(0, "Pattern", "integer", "7"), Template(1, "Curve", "curve"), Template(2, "Count", "integer", "9")], []),
+            [Port("pattern", new() { TemplateIndex = 0 }), Port("count", new() { TemplateIndex = 2 })]);
+
+        Assert.Equal(["Pattern", "Count"], inputs.Select(input => input.GetString("Name")));
+        Assert.Equal(9, inputs[1].FindChunk("PersistentData").FindChunk("Branch", 0).FindChunk("Item", 0).GetInt32("number"));
+    }
+
+    /// <summary>The app may write a new configuration for an added port, with nothing that marks it as added.</summary>
+    [Fact]
+    public void Treats_a_port_without_an_index_as_added_when_others_have_one()
+    {
+        var inputs = GetInputs(
+            Component([Template(0, "D1", "number"), Template(1, "D2", "number")], []),
+            [Port("d1", new() { TemplateIndex = 0 }), Port("new"), Port("d2", new() { TemplateIndex = 1 })]);
+
+        Assert.Equal(["D1", "D3", "D2"], inputs.Select(input => input.GetString("Name")));
+    }
+
+    [Fact]
+    public void Reads_the_template_index_from_a_document()
+    {
+        var document = NodePenDocument.Parse(
+            """{"nodes":{"n":{"portConfigurations":{"a":{"label":null,"flags":[],"templateIndex":2},"b":{"label":" ","flags":[],"templateIndex":null}}}}}""");
+
+        Assert.Equal([2, null], document.Nodes["n"].PortConfigurations.Values.Select(port => port.TemplateIndex));
+    }
+
     private static readonly Guid NodeId = new("0d3c2f4e-6a51-4d0c-8f0b-5b1f0a7c9e01");
 
     private static KeyValuePair<string, PortConfiguration> Port(string id, PortConfiguration? configuration = null) =>

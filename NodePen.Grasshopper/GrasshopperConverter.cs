@@ -326,6 +326,7 @@ public sealed partial class GrasshopperConverter(IEnumerable<NodeTemplate> templ
             // In a script or an expression, the name of a port is the name of a variable.
             var variables = ids.Select(id => GetLabel(node, id)).OfType<string>().ToHashSet();
 
+            var isRecorded = ids.Any(id => node.PortConfigurations.GetValueOrDefault(id)?.TemplateIndex is not null);
             var ports = new List<Port>();
             var matched = 0;
             var added = 0;
@@ -335,10 +336,10 @@ public sealed partial class GrasshopperConverter(IEnumerable<NodeTemplate> templ
                 var configuration = node.PortConfigurations.GetValueOrDefault(id);
                 var label = GetLabel(node, id);
 
-                // The user can add a port between others, so a port's place doesn't say which template it has. The editor
-                // only writes a description or a type for a port that was added.
+                // The user can add and remove ports, so a port's place doesn't say which template it has. The editor records
+                // that. In older documents, only an added port has a description or a type.
                 var isAdded = configuration is { Description: not null } or { TypeName: not null };
-                var index = isAdded ? -1 : matched++;
+                var index = isRecorded ? configuration?.TemplateIndex ?? -1 : isAdded ? -1 : matched++;
                 var port = templates.ElementAtOrDefault(index);
 
                 // Without a template, a port follows from the last one: "D2" gives "D3".

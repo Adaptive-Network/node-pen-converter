@@ -34,10 +34,10 @@ A hosted Compute server also needs its key, in a `RhinoComputeKey` header.
   templates, because the document doesn't hold them.
 - **Wires** need no conversion: in both formats, an input lists the ids of its sources. A slider, a panel or a parameter
   is its own output in Grasshopper, so a wire from one uses the id of the node.
-- **Added ports.** When a user adds a port to a component such as Merge, the converter follows on from the template's last
-  port: `D2` gives `D3`. To choose the name and type yourself, set `label`, `description` and `typeName` on the port's
-  configuration in the editor's `onPortAdded` callback. Keep a `description` or `typeName` there, because that is how the
-  converter tells an added port from the others.
+- **Added and removed ports.** The editor records which template port each port is, as `templateIndex`. An added port has
+  none, so it follows on from the template's last port: `D2` gives `D3`. To choose its name and type yourself, set `label`,
+  `description` and `typeName` on its configuration when the editor calls `onPortAdded`. In documents saved before the
+  editor recorded `templateIndex`, ports after a removed one still go by their position.
 - **Outputs.** Compute only returns what is in a group named `RH_OUT…`. The converter adds one for each output that is
   pinned in the script controls. `file.Outputs` says which node and port each result belongs to.
   `OutputSelection.All` returns every output of every node, for showing results on the canvas.
