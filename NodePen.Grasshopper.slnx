@@ -1,4 +1,7 @@
 <Solution>
   <Project Path="NodePen.Grasshopper.Tests/NodePen.Grasshopper.Tests.csproj" />
   <Project Path="NodePen.Grasshopper/NodePen.Grasshopper.csproj" />
+  <Project Path="NodePen.TemplateExporter.SamplePlugin/NodePen.TemplateExporter.SamplePlugin.csproj" />
+  <Project Path="NodePen.TemplateExporter.Tests/NodePen.TemplateExporter.Tests.csproj" />
+  <Project Path="NodePen.TemplateExporter/NodePen.TemplateExporter.csproj" />
 </Solution>

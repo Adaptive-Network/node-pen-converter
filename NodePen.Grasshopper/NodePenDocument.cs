@@ -113,22 +113,38 @@ public sealed record NodeTemplate
     public string Name { get; init; } = "";
     public string NickName { get; init; } = "";
     public string Description { get; init; } = "";
+    public List<string> Keywords { get; init; } = [];
+    /// <summary>A PNG as base64, or a data URI.</summary>
+    public string? Icon { get; init; }
+    public string LibraryName { get; init; } = "";
     public string Category { get; init; } = "";
+    public string Subcategory { get; init; } = "";
+    public bool IsObsolete { get; init; }
+    public bool IsHidden { get; init; }
     public List<PortTemplate> Inputs { get; init; } = [];
     public List<PortTemplate> Outputs { get; init; } = [];
+    /// <summary>The component's own menu options, which the converter doesn't read from here.</summary>
+    public List<JsonElement> Toggles { get; init; } = [];
 
     public static List<NodeTemplate> ParseList(string json) =>
         JsonSerializer.Deserialize<List<NodeTemplate>>(json, NodePenJson.Options) ?? [];
+
+    public static string WriteList(IEnumerable<NodeTemplate> templates) =>
+        JsonSerializer.Serialize(templates, NodePenJson.WriteOptions);
 }
 
 public sealed record PortTemplate
 {
     [JsonPropertyName("__order")]
     public int Order { get; init; }
+    /// <summary>"input" or "output".</summary>
+    [JsonPropertyName("__direction")]
+    public string Direction { get; init; } = "";
     public string Name { get; init; } = "";
     public string NickName { get; init; } = "";
     public string Description { get; init; } = "";
     public string TypeName { get; init; } = "";
+    public List<string> Keywords { get; init; } = [];
     public bool IsOptional { get; init; }
     public string? Access { get; init; }
     public string? DefaultValue { get; init; }
@@ -137,4 +153,12 @@ public sealed record PortTemplate
 internal static class NodePenJson
 {
     public static readonly JsonSerializerOptions Options = new(JsonSerializerDefaults.Web);
+
+    public static readonly JsonSerializerOptions WriteOptions = new(JsonSerializerDefaults.Web)
+    {
+        WriteIndented = true,
+        DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull,
+        // Keeps characters such as ² readable.
+        Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
+    };
 }
