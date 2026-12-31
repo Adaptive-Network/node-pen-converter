@@ -42,6 +42,44 @@ A hosted Compute server also needs its key, in a `RhinoComputeKey` header.
 
 Log `file.Warnings`: they say what was left out.
 
+## Templates for your own plugin
+
+The editor and the converter both need a template for each component. `NodePen.TemplateExporter` writes them from a built
+Grasshopper plugin. It doesn't need Rhino, and isn't tied to Windows.
+
+Mark the components that you want to support. The exporter only looks at the attribute's name, so declare it in the
+plugin itself:
+
+```csharp
+[AttributeUsage(AttributeTargets.Class, Inherited = false)]
+internal sealed class NodePenComponentAttribute : Attribute;
+
+[NodePenComponent]
+public class BeamComponent : GH_Component { … }
+```
+
+Then run the exporter after each build, by adding this to the plugin's `.csproj`. It needs the .NET 10 SDK, and here
+this repository is cloned next to the plugin's folder:
+
+```xml
+<Target Name="ExportNodePenTemplates" AfterTargets="Build" Condition="'$(TargetFramework)' == 'net7.0-windows'">
+  <Exec Command="dotnet run --project &quot;$(MSBuildThisFileDirectory)../node-pen-converter/NodePen.TemplateExporter&quot; -- &quot;$(TargetPath)&quot; &quot;$(TargetDir)templates.json&quot;" />
+</Target>
+```
+
+Set the condition to one of the plugin's own target frameworks, so that the exporter runs once per build.
+
+The exporter creates each marked component, which registers its ports, and reads them from there. It uses McNeel's
+Grasshopper library, with empty stand-ins for Windows Forms and System.Drawing.
+
+- **A component that makes geometry too early fails.** Rhino's geometry code only runs inside Rhino, so a component can't
+  make a Brep, for example, in its constructor or while it registers its ports. In `SolveInstance` it's fine. The build
+  fails and names the component, and the other templates are still written.
+- **Defaults** can be one number, text, boolean, colour, point, vector or domain. The build output lists any others.
+- **Icons** are read from embedded image files and `.resx` files. An icon that is drawn by code is left out.
+- **Menu options** (`toggles`) are always empty, because Grasshopper has no list of them.
+- **Grasshopper's own components** aren't in the file, so add these templates to the ones that you already use.
+
 ## Limits
 
 - Grasshopper 2 documents and clusters aren't converted.
@@ -55,7 +93,8 @@ Log `file.Warnings`: they say what was left out.
 
 ## Tests
 
-`dotnet test` in `NodePen.Grasshopper.Tests` reads converted files back with GH_IO, McNeel's own file library.
+`dotnet test` in `NodePen.Grasshopper.Tests` reads converted files back with GH_IO, McNeel's own file library. In
+`NodePen.TemplateExporter.Tests` it runs the exporter on a sample plugin, built for Rhino 7 (`net48`) and Rhino 8.
 
 Converted files were also loaded and solved with McNeel's Grasshopper 8.38 code, outside Rhino. Not tested yet: a real
 Rhino or Compute server, script and Expression nodes, and the bezier graph mapper's values.
